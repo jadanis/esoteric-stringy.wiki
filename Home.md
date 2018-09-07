@@ -188,7 +188,7 @@
 </table>
 
 <h3>Hello, World! - An Exhibition</h3>
-<p>Here's a list of all the <code>Hello, World!</code> programs from above in their initial executable state. That is to say a lot of the examples above don't have the command pointer at 0, and/or aren't type-able and are mid operation as it were. Below in order of occurrence are the programs above. </p>
+<p>Here's a list of all the <code>Hello, World!</code> programs from above in their initial executable state. That is to say a lot of the examples above don't have the command pointer at 0, and/or aren't type-able and are mid operation as it were. Below in order of occurrence are the programs above. Note that some examples above are actually iterations of the same program (the <code>@</code> and <code>\DEL</code> examples for instance) thus are show in order of earliest example appearance.</p>
 <ul>
     <li><code>&nbsp;.</code> not strictly an actual <code>Hello, World!</code> program</li>
     <li><code>!Hello, World.!</code></li>
