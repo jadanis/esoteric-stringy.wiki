@@ -200,9 +200,9 @@
     <li><code>i-!.ello, World!</code></li>
     <li><code>.Hello, World!</code></li>
     <li><code>$(-!2.ello, World!</code></li>
-    <li><code></code></li>
-    <li><code>$$<.ello, World!</code></li>
-    <li><code>C>(),.Hello, World</code></li>
+    <li><code>$9-0(@,$'DKKN+!.;., World!</code></li>
+    <li><code>$$&lt;.ello, World!</code></li>
+    <li><code>C&gt;(),.Hello, World</code></li>
     <li><code>!Hlo ol!el,Wrd?.</code></li>
     <li><code>$5-0(@,%.`) ],(?$~[,.Hello, World!</code></li>
     <li><code>Gd[.llo, World!</code></li>
