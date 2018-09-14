@@ -27,8 +27,8 @@
     </tr>
     <tr>
         <td><code>#</code></td>
-        <td>Read user input number</td>
-        <td>Behavior hasn't been completely determined</td>
+        <td>Length</td>
+        <td>Returns the length of the preceding string as and ASCII character<br/>Pointer at 7 <code>ello., #(2^(!,World!</code> -> <code>ello., \a(2^(!,World!</code></td>
     </tr>
     <tr>
         <td><code>$</code></td>
@@ -97,8 +97,8 @@
     </tr>
     <tr>
         <td><code>:</code></td>
-        <td>undefined</td>
-        <td></td>
+        <td>Save function</td>
+        <td>Takes the preceding string and keeps it so as to be called again by the function. If <code>:</code> is called again any previously saved function is overwritten and lost.<br/>Pointer at 5 <code>World:Hello$,$ |.!</code> -> <code>Hello$,$ |.!</code> pointer at 0</td>
     </tr>
     <tr>
         <td><code>;</code></td>
@@ -112,8 +112,8 @@
     </tr>
     <tr>
         <td><code>=</code></td>
-        <td></td>
-        <td></td>
+        <td>Equal to</td>
+        <td>Tests whether the left and right chars are equal if so return <code>1</code> else <code>0</code><br/>Pointer at 1 <code>A=A{.Hello, World!</code> -> <code>1{.Hello, World!</code></td>
     </tr>
     <tr>
         <td><code>&gt;</code></td>
@@ -137,8 +137,8 @@
     </tr>
     <tr>
         <td><code>\</code></td>
-        <td>Greater than or equal to function</td>
-        <td>If the left-char is greater than or equal to the right-char return <code>1</code> otherwise return <code>0</code>. Note this consumes the left and right chars.<br/>Pointer at 1 <code>B\A{.Hello, World!</code> -> <code>1{.Hello, World!</code></td>
+        <td>Greater than</td>
+        <td>If the left-char is greater than the right-char return <code>1</code> otherwise return <code>0</code>. Note this consumes the left and right chars.<br/>Pointer at 1 <code>B\A{.Hello, World!</code> -> <code>1{.Hello, World!</code></td>
     </tr>
     <tr>
         <td><code>]</code></td>
@@ -167,8 +167,8 @@
     </tr>
     <tr>
         <td><code>|</code></td>
-        <td>undefined</td>
-        <td></td>
+        <td>Call function</td>
+        <td>Calls a function save by <code>:</code> and pointer is at end of this code. If no function was saved it injects and empty string.<br/>Pointer at 7 <code>Hello, |.!</code> -> <code>Hello, World.!</code> pointer at 12. See example for <code>:</code> above</td>
     </tr>
     <tr>
         <td><code>}</code></td>
@@ -192,6 +192,7 @@
 <ul>
     <li><code>&nbsp;.</code> not strictly an actual <code>Hello, World!</code> program</li>
     <li><code>!Hello, World.!</code></li>
+    <li><code>ello$.$,$ #(2^(!,World!</code></li>
     <li><code>Hello$,. World!</code></li>
     <li><code>el(H.lo, World!</code></li>
     <li><code>)!.Hello, World</code></li>
@@ -200,8 +201,10 @@
     <li><code>i-!.ello, World!</code></li>
     <li><code>.Hello, World!</code></li>
     <li><code>$(-!2.ello, World!</code></li>
+    <li><code>World:Hello$,$ |.!</code></li>
     <li><code>$9-0(@,$'DKKN+!.;., World!</code></li>
     <li><code>$$&lt;.ello, World!</code></li>
+    <li><code>A=A{.Hello, World!</code></li>
     <li><code>C&gt;(),.Hello, World</code></li>
     <li><code>!Hlo ol!el,Wrd?.</code></li>
     <li><code>$5-0(@,%.`) ],(?$~[,.Hello, World!</code></li>
