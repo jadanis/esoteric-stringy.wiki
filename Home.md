@@ -38,7 +38,7 @@
     <tr>
         <td><code>%</code></td>
         <td>Modulo</td>
-        <td>Performs the modulo function on ALL preceding characters with the character on the right.<br/>I might change this function</td>
+        <td>Performs the modulo function on preceding characters with the right char<br/>Pointer at 1 <code>h%H(,(o(l(l(e(H.World!</code> -> <code>&nbsp;(,(o(l(l(e(H.World!</code> pointer at 7</td>
     </tr>
     <tr>
         <td><code>&amp;</code></td>
@@ -62,8 +62,8 @@
     </tr>
     <tr>
         <td><code>*</code></td>
-        <td>Multiply</td>
-        <td>Pending if this is final or not</td>
+        <td>Operate on One Character</td>
+        <td>Uses the right char to operate on only the left char and not the whole preceding string.<br/>Pointer at 5 <code>Hellp*]., World!</code> -> <code>Hello., World!</code></td>
     </tr>
     <tr>
         <td><code>+</code></td>
@@ -194,8 +194,10 @@
     <li><code>!Hello, World.!</code></li>
     <li><code>ello$.$,$ #(2^(!,World!</code></li>
     <li><code>Hello$,. World!</code></li>
+    <li><code>h%H(,(o(l(l(e(H.World!</code></li>
     <li><code>el(H.lo, World!</code></li>
     <li><code>)!.Hello, World</code></li>
+    <li><code>Hellp*]., World!</code></li>
     <li><code>$'DKKN+!., World!</code></li>
     <li><code>$.Hello,, World!</code></li>
     <li><code>i-!.ello, World!</code></li>
