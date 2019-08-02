@@ -22,7 +22,7 @@
     </tr>
     <tr>
         <td><code>"</code></td>
-        <td>undefined</td>
+        <td>Upper case</td>
         <td></td>
     </tr>
     <tr>
@@ -47,7 +47,7 @@
     </tr>
     <tr>
         <td><code>'</code></td>
-        <td>undefined</td>
+        <td>Lower case</td>
         <td></td>
     </tr>
     <tr>
