@@ -209,7 +209,7 @@
     <li><code>A=A{.Hello, World!</code></li>
     <li><code>C&gt;(),.Hello, World</code></li>
     <li><code>!Hlo ol!el,Wrd?.</code></li>
-    <li><code>$5-0(@,%.`) ],(?$~[,.Hello, World!</code></li>
+    <li><code>$4-0(@,%.`0],(?$~[,.Hello, World!</code></li>
     <li><code>Gd[.llo, World!</code></li>
     <li><code>B\A{.Hello, World!</code></li>
     <li><code>If].llo, World!</code></li>
